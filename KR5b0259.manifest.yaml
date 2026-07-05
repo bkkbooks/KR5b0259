@@ -32,9 +32,9 @@ editions:
 - short: SJB
 assets:
   parts:
-  - {seq: 0, filename: KR5b0259_000.yaml, hash: 'sha256:4d2686862ee1b250aba507d2e58b069e275e4e97a69b07333d49d47292d21145'}
+  - {seq: 0, filename: KR5b0259_000.yaml, hash: 'sha256:ed115ce17b95bc64627551539f76786ba5a0401e1e1293b8b60101f385580206'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5b0259_000.markers.yaml, hash: 'sha256:be67aee70fb77e56fe4888eb1c01aef8a982b59eb91bb09600f54d9c20098f44'}
+  - {seq: 0, role: markers, filename: assets/KR5b0259_000.markers.yaml, hash: 'sha256:9af6e77d8c4c5e384aa579c680a17a18a28ad25d728ca19b12caee6a46171502'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,4 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:d7c461d5e2cb8e5c499eebaa61141011d9ef77b4bf64d5d2b8d8db12489c2a20
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f59c3f947b3bc145e076c76f6d2306d7a61dd991d74f1344d26e64b464dac848
